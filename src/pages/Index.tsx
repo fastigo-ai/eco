@@ -1,4 +1,5 @@
 import Navbar from '@/components/Navbar';
+import HeroBanner from '@/components/HeroBanner';
 import ProductSlider from '@/components/ProductSlider';
 import BrandFeatures from '@/components/BrandFeatures';
 import CategoryCards from '@/components/CategoryCards';
@@ -9,10 +10,7 @@ const Index = () => {
   return (
     <div className="min-h-screen bg-background">
       <Navbar />
-      
-      {/* Hero spacer for fixed navbar */}
-      <div className="h-24 lg:h-28" />
-      
+      <HeroBanner />
       <ProductSlider />
       <BrandFeatures />
       <CategoryCards />
