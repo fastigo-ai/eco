@@ -4,6 +4,7 @@ import ProductSlider from '@/components/ProductSlider';
 import BrandFeatures from '@/components/BrandFeatures';
 import CategoryCards from '@/components/CategoryCards';
 import FeaturedProducts from '@/components/FeaturedProducts';
+import InstagramReels from '@/components/InstagramReels';
 import Footer from '@/components/Footer';
 
 const Index = () => {
@@ -15,6 +16,7 @@ const Index = () => {
       <BrandFeatures />
       <CategoryCards />
       <FeaturedProducts />
+      <InstagramReels />
       <Footer />
     </div>
   );

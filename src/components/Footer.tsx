@@ -1,43 +1,43 @@
-import { Instagram, Facebook, Twitter, Youtube } from 'lucide-react';
+import { Instagram, Facebook, Twitter, Youtube } from "lucide-react";
 
 const Footer = () => {
   const footerLinks = {
     shop: [
-      { name: 'New Arrivals', href: '#' },
-      { name: 'Handbags', href: '#' },
-      { name: 'Ready to Wear', href: '#' },
-      { name: 'Shoes', href: '#' },
-      { name: 'Accessories', href: '#' },
-      { name: 'Beauty', href: '#' },
+      { name: "New Arrivals", href: "#" },
+      { name: "Handbags", href: "#" },
+      { name: "Ready to Wear", href: "#" },
+      { name: "Shoes", href: "#" },
+      { name: "Accessories", href: "#" },
+      { name: "Beauty", href: "#" },
     ],
     support: [
-      { name: 'Contact Us', href: '#' },
-      { name: 'FAQs', href: '#' },
-      { name: 'Shipping & Returns', href: '#' },
-      { name: 'Size Guide', href: '#' },
-      { name: 'Store Locator', href: '#' },
-      { name: 'Book an Appointment', href: '#' },
+      { name: "Contact Us", href: "#" },
+      { name: "FAQs", href: "#" },
+      { name: "Shipping & Returns", href: "#" },
+      { name: "Size Guide", href: "#" },
+      { name: "Store Locator", href: "#" },
+      { name: "Book an Appointment", href: "#" },
     ],
     company: [
-      { name: 'About Us', href: '#' },
-      { name: 'Sustainability', href: '#' },
-      { name: 'Careers', href: '#' },
-      { name: 'Press', href: '#' },
-      { name: 'Affiliates', href: '#' },
+      { name: "About Us", href: "#" },
+      { name: "Sustainability", href: "#" },
+      { name: "Careers", href: "#" },
+      { name: "Press", href: "#" },
+      { name: "Affiliates", href: "#" },
     ],
     legal: [
-      { name: 'Privacy Policy', href: '#' },
-      { name: 'Terms of Service', href: '#' },
-      { name: 'Cookie Policy', href: '#' },
-      { name: 'Accessibility', href: '#' },
+      { name: "Privacy Policy", href: "#" },
+      { name: "Terms of Service", href: "#" },
+      { name: "Cookie Policy", href: "#" },
+      { name: "Accessibility", href: "#" },
     ],
   };
 
   const socialLinks = [
-    { icon: Instagram, href: '#', label: 'Instagram' },
-    { icon: Facebook, href: '#', label: 'Facebook' },
-    { icon: Twitter, href: '#', label: 'Twitter' },
-    { icon: Youtube, href: '#', label: 'YouTube' },
+    { icon: Instagram, href: "#", label: "Instagram" },
+    { icon: Facebook, href: "#", label: "Facebook" },
+    { icon: Twitter, href: "#", label: "Twitter" },
+    { icon: Youtube, href: "#", label: "YouTube" },
   ];
 
   return (
@@ -47,10 +47,11 @@ const Footer = () => {
         <div className="container mx-auto px-4 lg:px-8 py-12 lg:py-16">
           <div className="max-w-xl mx-auto text-center">
             <h3 className="font-display text-2xl lg:text-3xl font-light mb-4">
-              Join the World of Luxuria
+              Join the World of Oinori
             </h3>
             <p className="text-sm text-primary-foreground/70 mb-6 font-body">
-              Subscribe to receive exclusive updates, early access to new collections, and personalized style recommendations.
+              Subscribe to receive exclusive updates, early access to new
+              collections, and personalized style recommendations.
             </p>
             <form className="flex flex-col sm:flex-row gap-3">
               <input
@@ -164,11 +165,11 @@ const Footer = () => {
             </div>
 
             <h2 className="font-display text-xl tracking-[0.1em] uppercase">
-              LUXURIA
+              Oinori
             </h2>
 
             <p className="text-xs text-primary-foreground/50 font-body">
-              © 2024 Luxuria. All rights reserved.
+              © 2024 Oinori . All rights reserved.
             </p>
           </div>
         </div>

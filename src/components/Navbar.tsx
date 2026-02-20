@@ -74,7 +74,7 @@ const Navbar = () => {
           >
             <Link to="/" className="block">
               <h1 className="font-display text-xl lg:text-2xl font-semibold tracking-[0.15em] uppercase">
-                LUXURIA
+                Oinori
               </h1>
             </Link>
           </motion.div>
